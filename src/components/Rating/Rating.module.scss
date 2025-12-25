@@ -1,0 +1,23 @@
+.Colored {
+    background-color: teal;
+    color: white;
+}
+
+.Rate {
+    margin: 1rem 0 1rem;
+
+    span {
+        font-size: normal;
+        cursor: pointer;
+        padding: 0.5rem 1rem;
+        border-radius: 4px;
+        border: thin solid teal;
+        margin: 0 0.5rem;
+
+        &:hover {
+            background-color: teal;
+            color: white;
+        }
+    }
+
+}

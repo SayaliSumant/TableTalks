@@ -1,0 +1,33 @@
+@use '../Form' as *;
+
+.FoodReviewForm {
+    @extend %Form;
+}
+
+.Select {
+    padding: 0.5rem;
+    display: block;
+    border-radius: 4px;
+    margin: 0.5rem;
+    border: thin solid #ccc;
+}
+
+
+.Rate {
+    margin: 0.5rem 0 1rem;
+
+    span {
+        font-size: normal;
+        cursor: pointer;
+        padding: 0.5rem 1rem;
+        border-radius: 4px;
+        border: thin solid teal;
+        margin: 0 0.5rem;
+
+        &:hover {
+            background-color: teal;
+            color: white;
+        }
+    }
+
+}

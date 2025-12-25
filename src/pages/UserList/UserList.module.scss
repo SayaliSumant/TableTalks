@@ -1,0 +1,24 @@
+.UserDetails {
+    flex: 1;
+    background-color: white;
+    margin: 6rem 1rem;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px 2px #ccc;
+}
+
+.UserDetailsTable {
+    margin: auto;
+    width: 100%;
+
+    th, td {
+        padding: 0.5rem;
+        background-color: beige;
+        width: 25%;
+    }
+
+    td {
+        background-color: white;
+        text-align: center;
+        cursor: pointer;
+    }
+}

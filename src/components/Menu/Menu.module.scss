@@ -1,0 +1,26 @@
+.Menu {
+    margin: 5.5rem 1rem 0;
+    padding: 1rem 1.5rem;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #ccc;
+
+    h1 {
+        text-align: center;
+        color: #394353;
+        margin-bottom: 1.5rem;
+        font-size: 1.8rem;
+        font-weight: 600;
+    }
+
+    h3 {
+        margin-top: 1.5rem;
+        color: teal;
+    }
+}
+
+.Category {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 2rem;
+}

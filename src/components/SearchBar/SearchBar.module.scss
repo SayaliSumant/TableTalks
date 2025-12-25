@@ -1,0 +1,19 @@
+.SearchBar {
+    border: thin solid #ccc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30%;
+    border-radius: 4px;
+    margin: 0.5rem;
+
+    input {
+        border: none;
+        width: 90%;
+        padding: 0.5rem;
+    }
+
+    svg {
+        width: 10%;
+    }
+}

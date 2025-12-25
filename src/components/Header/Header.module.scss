@@ -1,0 +1,71 @@
+.Header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 0.1rem 1rem;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e6e6e6;
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.05);
+
+    nav {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0.6rem 2rem;
+        margin: 0 auto;
+
+        .Heading {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            cursor: pointer;
+            
+            h1 {
+                color: #585656;
+            }
+        }   
+
+        .HeaderItems {
+            display: flex;
+            align-items: center;
+        }
+
+        .UserIcon {
+            position: relative;
+            display: flex;
+            align-items: center;
+            gap: 0.3rem;
+            cursor: pointer;
+            transition: transform 0.2s ease;
+        }
+
+        .UserIcon:hover .Dropdown{
+            display: block;
+        }
+    }
+}
+
+
+.Dropdown {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    padding: 0.5rem 0;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    list-style-type: none;
+    background-color: #F5F5F5;
+    width: 150px;
+        
+    li {
+        padding: 0.6rem 1rem;
+        font-size: 0.95rem;
+        color: #333;
+
+        &:hover {
+            background-color: #ffffff;
+        }
+    }
+}

@@ -1,0 +1,54 @@
+.RestaurantList {
+    margin: 5.5rem 1rem 0;
+    background-color: #F5F5F5;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.Header {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 1rem;
+    background-color: #ffffff;
+    border: 1px solid #e6e6e6;
+    padding: 0.5rem 1rem;
+    box-shadow: 0 0 5px #ccc
+}
+
+.Select {
+    padding: 0.5rem 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: white;
+    color: #585656;
+    cursor: pointer;
+}
+
+.Restaurants {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+}
+
+
+.PaginationBtn {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+
+    margin: 1rem;
+
+    svg {
+        background-color: beige;
+        padding: 0.5rem;
+        border: thin solid;
+
+        cursor: pointer;
+
+        &:hover {
+            box-shadow:  0 0 10px 0 #ccc; 
+        }
+    }
+}

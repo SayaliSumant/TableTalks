@@ -1,0 +1,38 @@
+.FormContainer {
+    padding: 1rem;
+    border-radius: 25px;
+    width: 30%;
+    background-color: #e5edf1;
+    text-align: center;
+    box-shadow: 0 0 8px 2px #ccc;
+    margin: 10rem 0 0;
+    justify-self: center;
+
+    h2 {
+        margin-bottom: 0.5rem;
+    }
+}
+
+%Form {
+    display: grid;
+    place-items: center;
+    
+    .Span {
+        color: teal;
+        font-weight: 600;
+        cursor: pointer;
+
+        &:hover {
+            text-decoration: underline;
+        }
+    }
+}
+
+.Select {
+    padding: 0.5rem 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: white;
+    color: #585656;
+    cursor: pointer;
+}

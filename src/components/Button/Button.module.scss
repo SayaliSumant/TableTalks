@@ -1,0 +1,13 @@
+.Button {
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 6px;
+  background: teal;
+  color: white;
+  cursor: pointer;
+  margin: 0.5rem;
+
+  &:hover {
+    background: rgb(2, 94, 94);
+  }
+}

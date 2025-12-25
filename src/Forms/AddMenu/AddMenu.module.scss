@@ -1,0 +1,14 @@
+@use '../Form' as *;
+
+.RegisterForm {
+    @extend %Form;
+}
+
+.Input {
+  display: block;
+  padding: 0.6rem 0.8rem;
+  margin: 0.5rem 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}

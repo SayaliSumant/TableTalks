@@ -1,0 +1,46 @@
+.RestoPage {
+    margin: 6rem 1rem 0;
+    padding: 1rem 1.5rem;
+    gap: 2rem;
+
+    div {
+        background-color: white;
+        border-radius: 10px;
+        padding: 1.5rem;
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 2rem;
+        color: #585656;
+        margin-bottom: 0.8rem;
+        font-weight: 600;
+    }
+
+    img {
+        width: 50%;
+        border-radius: 8px;
+        margin: 0.5rem 0 1rem;
+    }
+
+    h4 {
+        color: teal;
+        margin: 0.5rem 0;
+    }
+
+    p {
+        color: #585656;
+        margin: 0.3rem 0;
+    }
+
+}
+
+.Dishes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+
+    div{
+        box-shadow: 0 2px 8px #ccc;
+    }
+}

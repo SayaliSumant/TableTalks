@@ -1,0 +1,5 @@
+@use '../Form' as *;
+
+.RegisterForm {
+    @extend %Form;
+}
